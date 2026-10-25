@@ -31,10 +31,3 @@ Movie Explorer is a responsive web application that helps users discover movies 
 ### Watch lists
 
 ![Watch list](./screenshots/watchlist.png)
-
-## Getting Started
-
-1. Clone the repository
-2. Open the project folder
-3. Launch `index.html` using Live Server or any local server
-4. Add your TMDB API key if required
